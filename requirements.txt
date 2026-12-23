@@ -1,0 +1,6 @@
+﻿streamlit
+PyJWT
+bcrypt
+pytest
+pandas
+plotly
